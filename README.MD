@@ -2,10 +2,10 @@
 # ✅ Checklist Eindopdracht Website (HTML & CSS)
 
 ## 1. Bestanden & structuur
-- [ ] Heb ik een **index.html** en minimaal 2 extra pagina’s?
-- [ ] Staat mijn CSS in een **aparte map** (`/css/style.css`)?
-- [ ] Zijn alle afbeeldingen in een **/images/** map geplaatst?
-- [ ] Is mijn mappenstructuur overzichtelijk en correct?
+- [x] Heb ik een **index.html** en minimaal 2 extra pagina’s?
+- [x] Staat mijn CSS in een **aparte map** (`/css/style.css`)?
+- [x] Zijn alle afbeeldingen in een **/images/** map geplaatst?
+- [x] Is mijn mappenstructuur overzichtelijk en correct?
 
 ---
 
