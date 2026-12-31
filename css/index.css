@@ -1,0 +1,117 @@
+:root {
+    --saliegroen: #7C8F68;
+    --zeegroengrijs: #C3CCBA;
+    --oudrose: #B6546F;
+    --mosgroen: #485838;
+    --boreaux: #8A2641;
+    --auberginezwart: #1C060C;
+    --kalkwit: #FFFDFB;
+    --marge: 24px;
+}
+
+* {
+    font-family: 'Inter', sans-serif;
+    box-sizing:border-box;
+}
+
+body{
+    margin: 0;
+}
+
+.hero {
+    position: relative;
+    color: var(--kalkwit);
+}
+
+.hero-afbeelding-mobile {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.hero-afbeelding-tablet {
+    display: none;
+    width: 100%;
+    height: auto;
+}
+.hero-afbeelding-desktop {
+    display: none;
+    width: 100%;
+    height: auto;
+}
+.hero-tekst {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 30px var(--marge);
+}
+
+.hero h1 {
+    color: var(--oudrose);
+    font-size: 36px;
+    font-weight: 900;
+}
+
+.hero p {
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 30px;
+    color: #485838;
+    margin-bottom: 40px;
+}
+
+.button  {
+    font-size: 15px;
+    align-items: center;
+    padding: 14px 24px;
+    
+}
+
+#groen {
+    color: #FFFDFB;
+    background-color:#7C8F68;
+    border: 1px solid var(--mosgroen);
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+@media (min-width:768px) {
+    .hero-afbeelding-tablet {
+     display: block;
+    }
+
+    .hero-afbeelding-mobile {
+    display: none;
+    }
+    .hero h1 {
+    font-size: 48px;
+   
+    }
+
+    .hero p {
+        font-size: 20px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .hero-afbeelding-mobile {
+    display: none;
+    }
+     .hero-afbeelding-tablet {
+     display: none;
+    }
+
+    .hero-afbeelding-desktop {
+     display: block;
+    }
+     .hero h1 {
+    font-size: 64px;
+    width: 702px;
+    }
+
+    .hero p {
+        font-size: 20px;
+         width: 628px;
+    }
+}
